@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Known Organic Beauty | Premium Organic Skincare Distributor</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400;1,500&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+<base target="_blank">
+</head>
+<body>
+
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loading-content">
+            <div class="loading-leaf"><i class="fas fa-leaf"></i></div>
+            <div class="loading-brand">Known <span>Organic</span> Beauty</div>
+            <div class="loading-sub">Premium Skincare Distribution</div>
+            <div class="loading-bar"><div class="loading-fill"></div></div>
+        </div>
+    </div>
+
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="top-bar-content">
+            <div class="top-left">
+                <span><i class="fas fa-truck"></i> Free shipping on orders over $500</span>
+                <span class="divider">|</span>
+                <span><i class="fas fa-phone"></i> +1 (800) 555-BEAUTY</span>
+            </div>
+            <div class="top-right">
+                <a href="#"><i class="fas fa-user"></i> Account</a>
+                <a href="#"><i class="fas fa-heart"></i> Wishlist</a>
+                <a href="#"><i class="fas fa-shopping-cart"></i> Cart <span class="cart-badge">0</span></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Mobile Nav Overlay -->
+    <div class="mobile-overlay" id="mobileOverlay"></div>
+    <div class="mobile-nav" id="mobileNav">
+        <button class="mobile-close" id="mobileClose"><i class="fas fa-times"></i></button>
+        <div class="mobile-brand">
+            <div class="mobile-brand-icon"><i class="fas fa-leaf"></i></div>
+            <div class="mobile-brand-text">Known <span>Organic</span> Beauty</div>
+        </div>
+        <ul class="mobile-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#brands">Our Brands</a></li>
+            <li><a href="#catalog">Product Catalog</a></li>
+            <li><a href="#wholesale">Wholesale</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#testimonials">Partners</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button class="mobile-shop">Browse Catalog</button>
+    </div>
+
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <a href="#home" class="nav-brand">
+            <div class="brand-icon"><i class="fas fa-leaf"></i></div>
+            <div class="brand-text">
+                <span class="brand-main">Known <span class="brand-highlight">Organic</span></span>
+                <span class="brand-sub">Premium Skincare Distribution</span>
+            </div>
+        </a>
+        <div class="nav-search-bar">
+            <input type="text" placeholder="Search products, brands, categories...">
+            <button><i class="fas fa-search"></i></button>
+        </div>
+        <ul class="nav-menu">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#brands">Brands</a></li>
+            <li><a href="#catalog">Catalog</a></li>
+            <li><a href="#wholesale">Wholesale</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+            <button class="nav-wishlist"><i class="far fa-heart"></i></button>
+            <button class="nav-cart"><i class="fas fa-shopping-cart"></i><span class="cart-count">0</span></button>
+            <button class="nav-cta">Get Quote</button>
+            <button class="nav-toggle" id="navToggle"><i class="fas fa-bars"></i></button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+
+        <!-- Floating Botanical Elements -->
+        <div class="botanical botanical-1"><i class="fas fa-leaf"></i></div>
+        <div class="botanical botanical-2"><i class="fas fa-seedling"></i></div>
+        <div class="botanical botanical-3"><i class="fas fa-spa"></i></div>
+        <div class="botanical botanical-4"><i class="fas fa-leaf"></i></div>
+        <div class="botanical botanical-5"><i class="fas fa-fan"></i></div>
+
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="hero-tag">Premium Organic Skincare Distributor</div>
+                <h1 class="hero-title">Curated Organic Beauty,<br><span class="title-accent">Delivered at Scale.</span></h1>
+                <p class="hero-desc">We source the finest organic skincare from trusted manufacturers worldwide and deliver premium products to retailers, spas, salons, and beauty professionals at competitive wholesale prices.</p>
+                <div class="hero-actions">
+                    <a href="#catalog" class="btn-primary"><i class="fas fa-th-large"></i>Browse Catalog</a>
+                    <a href="#wholesale" class="btn-secondary"><i class="fas fa-file-invoice-dollar"></i>Request Wholesale Quote</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="hero-stat">
+                        <div class="stat-num">50+</div>
+                        <div class="stat-label">Partner Brands</div>
+                    </div>
+                    <div class="hero-stat">
+                        <div class="stat-num">500+</div>
+                        <div class="stat-label">Products</div>
+                    </div>
+                    <div class="hero-stat">
+                        <div class="stat-num">2K+</div>
+                        <div class="stat-label">Business Clients</div>
+                    </div>
+                    <div class="hero-stat">
+                        <div class="stat-num">98%</div>
+                        <div class="stat-label">Satisfaction Rate</div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-product-grid">
+                    <div class="hp-item hp-large">
+                        <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=400&q=80" alt="Organic Cream">
+                        <div class="hp-badge">Best Seller</div>
+                    </div>
+                    <div class="hp-item">
+                        <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=300&q=80" alt="Serum">
+                    </div>
+                    <div class="hp-item">
+                        <img src="https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=300&q=80" alt="Face Mask">
+                    </div>
+                    <div class="hp-item">
+                        <img src="https://images.unsplash.com/photo-1556228578-0d85b1a4d571?w=300&q=80" alt="Oil">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trusted By Section -->
+    <section class="trusted-by">
+        <div class="trusted-content">
+            <p class="trusted-label">Trusted by leading retailers & spas nationwide</p>
+            <div class="trusted-logos">
+                <div class="t-logo"><i class="fas fa-spa"></i><span>Serenity Spa</span></div>
+                <div class="t-logo"><i class="fas fa-store"></i><span>Glow Retail</span></div>
+                <div class="t-logo"><i class="fas fa-hotel"></i><span>LuxStay Hotels</span></div>
+                <div class="t-logo"><i class="fas fa-cut"></i><span>Chic Salon</span></div>
+                <div class="t-logo"><i class="fas fa-heart"></i><span>Pure Wellness</span></div>
+                <div class="t-logo"><i class="fas fa-leaf"></i><span>Green Beauty Co</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Brands Section -->
+    <section class="brands" id="brands">
+        <div class="section-header reveal">
+            <span class="section-tag">Our Portfolio</span>
+            <h2 class="section-title">Partner Brands We Distribute</h2>
+            <p class="section-desc">We carefully select and partner with the most reputable organic skincare manufacturers to bring you a diverse range of premium products.</p>
+        </div>
+        <div class="brands-grid">
+            <div class="brand-card reveal">
+                <div class="brand-logo"><i class="fas fa-seedling"></i></div>
+                <h3>Nature's Essence</h3>
+                <p>Premium botanical skincare line with 100% organic ingredients sourced from sustainable farms.</p>
+                <div class="brand-meta">
+                    <span><i class="fas fa-box"></i> 45 Products</span>
+                    <span><i class="fas fa-star"></i> 4.8 Rating</span>
+                </div>
+                <a href="#" class="brand-link">View Products <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="brand-card reveal">
+                <div class="brand-logo" style="background: linear-gradient(135deg, #d4a574, #c9956c);"><i class="fas fa-sun"></i></div>
+                <h3>Golden Glow Co.</h3>
+                <p>Luxury anti-aging and brightening formulas featuring rare natural extracts and gold particles.</p>
+                <div class="brand-meta">
+                    <span><i class="fas fa-box"></i> 32 Products</span>
+                    <span><i class="fas fa-star"></i> 4.9 Rating</span>
+                </div>
+                <a href="#" class="brand-link">View Products <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="brand-card reveal">
+                <div class="brand-logo" style="background: linear-gradient(135deg, #7ba3a8, #5d8a8f);"><i class="fas fa-water"></i></div>
+                <h3>Pure Hydration</h3>
+                <p>Deep moisture and hydration-focused products with marine-based and hyaluronic formulations.</p>
+                <div class="brand-meta">
+                    <span><i class="fas fa-box"></i> 28 Products</span>
+                    <span><i class="fas fa-star"></i> 4.7 Rating</span>
+                </div>
+                <a href="#" class="brand-link">View Products <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="brand-card reveal">
+                <div class="brand-logo" style="background: linear-gradient(135deg, #c8a2c8, #b088b0);"><i class="fas fa-spa"></i></div>
+                <h3>Lavender Dreams</h3>
+                <p>Aromatherapy-infused skincare with calming lavender, chamomile, and essential oil blends.</p>
+                <div class="brand-meta">
+                    <span><i class="fas fa-box"></i> 38 Products</span>
+                    <span><i class="fas fa-star"></i> 4.8 Rating</span>
+                </div>
+                <a href="#" class="brand-link">View Products <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="brand-card reveal">
+                <div class="brand-logo" style="background: linear-gradient(135deg, #8fbc8f, #6b8e6b);"><i class="fas fa-leaf"></i></div>
+                <h3>Green Earth Labs</h3>
+                <p>Clinical-grade organic skincare backed by dermatological research and natural science.</p>
+                <div class="brand-meta">
+                    <span><i class="fas fa-box"></i> 52 Products</span>
+                    <span><i class="fas fa-star"></i> 4.9 Rating</span>
+                </div>
+                <a href="#" class="brand-link">View Products <i class="fas fa-arrow-right"></i></a>
+            </div>
+            <div class="brand-card reveal">
+                <div class="brand-logo" style="background: linear-gradient(135deg, #deb887, #cd853f);"><i class="fas fa-mortar-pestle"></i></div>
+                <h3>Herbal Traditions</h3>
+                <p>Ancient herbal remedies meets modern skincare with turmeric, neem, and ayurvedic formulas.</p>
+                <div class="brand-meta">
+                    <span><i class="fas fa-box"></i> 41 Products</span>
+                    <span><i class="fas fa-star"></i> 4.7 Rating</span>
+                </div>
+                <a href="#" class="brand-link">View Products <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Catalog Section -->
+    <section class="catalog" id="catalog">
+        <div class="section-header reveal">
+            <span class="section-tag">Product Catalog</span>
+            <h2 class="section-title">Browse Our Collection</h2>
+            <p class="section-desc">From cleansers to serums, moisturizers to masks — find everything your business needs in one place.</p>
+        </div>
+        <div class="catalog-filters reveal">
+            <button class="filter-btn active">All Products</button>
+            <button class="filter-btn">Cleansers</button>
+            <button class="filter-btn">Moisturizers</button>
+            <button class="filter-btn">Serums</button>
+            <button class="filter-btn">Masks</button>
+            <button class="filter-btn">Oils</button>
+            <button class="filter-btn">Sun Care</button>
+        </div>
+        <div class="catalog-grid">
+            <div class="product-card reveal">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=400&q=80" alt="Organic Face Cream">
+                    <div class="product-overlay">
+                        <button class="p-btn p-view"><i class="fas fa-eye"></i></button>
+                        <button class="p-btn p-cart"><i class="fas fa-cart-plus"></i></button>
+                        <button class="p-btn p-wish"><i class="far fa-heart"></i></button>
+                    </div>
+                    <span class="product-tag">Best Seller</span>
+                </div>
+                <div class="product-info">
+                    <div class="product-brand">Nature's Essence</div>
+                    <h4 class="product-name">Organic Hydrating Face Cream</h4>
+                    <div class="product-rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i> <span>4.8</span></div>
+                    <div class="product-pricing">
+                        <span class="price-wholesale">$18.50 <small>wholesale</small></span>
+                        <span class="price-retail">$42.00 <small>retail</small></span>
+                    </div>
+                    <div class="product-meta">
+                        <span><i class="fas fa-box"></i> Min: 12 units</span>
+                        <span><i class="fas fa-truck"></i> In Stock</span>
+                    </div>
+                </div>
+            </div>
+            <div class="product-card reveal">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=400&q=80" alt="Vitamin C Serum">
+                    <div class="product-overlay">
+                        <button class="p-btn p-view"><i class="fas fa-eye"></i></button>
+                        <button class="p-btn p-cart"><i class="fas fa-cart-plus"></i></button>
+                        <button class="p-btn p-wish"><i class="far fa-heart"></i></button>
+                    </div>
+                    <span class="product-tag tag-new">New</span>
+                </div>
+                <div class="product-info">
+                    <div class="product-brand">Golden Glow Co.</div>
+                    <h4 class="product-name">Vitamin C Brightening Serum</h4>
+                    <div class="product-rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> <span>4.9</span></div>
+                    <div class="product-pricing">
+                        <span class="price-wholesale">$24.00 <small>wholesale</small></span>
+                        <span class="price-retail">$58.00 <small>retail</small></span>
+                    </div>
+                    <div class="product-meta">
+                        <span><i class="fas fa-box"></i> Min: 8 units</span>
+                        <span><i class="fas fa-truck"></i> In Stock</span>
+                    </div>
+                </div>
+            </div>
+            <div class="product-card reveal">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1571781926291-c477ebfd024b?w=400&q=80" alt="Clay Mask">
+                    <div class="product-overlay">
+                        <button class="p-btn p-view"><i class="fas fa-eye"></i></button>
+                        <button class="p-btn p-cart"><i class="fas fa-cart-plus"></i></button>
+                        <button class="p-btn p-wish"><i class="far fa-heart"></i></button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <div class="product-brand">Green Earth Labs</div>
+                    <h4 class="product-name">Detox Clay Face Mask</h4>
+                    <div class="product-rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> <span>4.7</span></div>
+                    <div class="product-pricing">
+                        <span class="price-wholesale">$12.75 <small>wholesale</small></span>
+                        <span class="price-retail">$32.00 <small>retail</small></span>
+                    </div>
+                    <div class="product-meta">
+                        <span><i class="fas fa-box"></i> Min: 20 units</span>
+                        <span><i class="fas fa-truck"></i> In Stock</span>
+                    </div>
+                </div>
+            </div>
+            <div class="product-card reveal">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1556228578-0d85b1a4d571?w=400&q=80" alt="Face Oil">
+                    <div class="product-overlay">
+                        <button class="p-btn p-view"><i class="fas fa-eye"></i></button>
+                        <button class="p-btn p-cart"><i class="fas fa-cart-plus"></i></button>
+                        <button class="p-btn p-wish"><i class="far fa-heart"></i></button>
+                    </div>
+                    <span class="product-tag">Popular</span>
+                </div>
+                <div class="product-info">
+                    <div class="product-brand">Herbal Traditions</div>
+                    <h4 class="product-name">Rosehip Renewal Face Oil</h4>
+                    <div class="product-rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i> <span>4.8</span></div>
+                    <div class="product-pricing">
+                        <span class="price-wholesale">$22.00 <small>wholesale</small></span>
+                        <span class="price-retail">$55.00 <small>retail</small></span>
+                    </div>
+                    <div class="product-meta">
+                        <span><i class="fas fa-box"></i> Min: 10 units</span>
+                        <span><i class="fas fa-truck"></i> In Stock</span>
+                    </div>
+                </div>
+            </div>
+            <div class="product-card reveal">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe15?w=400&q=80" alt="Cleanser">
+                    <div class="product-overlay">
+                        <button class="p-btn p-view"><i class="fas fa-eye"></i></button>
+                        <button class="p-btn p-cart"><i class="fas fa-cart-plus"></i></button>
+                        <button class="p-btn p-wish"><i class="far fa-heart"></i></button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <div class="product-brand">Pure Hydration</div>
+                    <h4 class="product-name">Gentle Foam Cleanser</h4>
+                    <div class="product-rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i> <span>4.9</span></div>
+                    <div class="product-pricing">
+                        <span class="price-wholesale">$14.50 <small>wholesale</small></span>
+                        <span class="price-retail">$36.00 <small>retail</small></span>
+                    </div>
+                    <div class="product-meta">
+                        <span><i class="fas fa-box"></i> Min: 15 units</span>
+                        <span><i class="fas fa-truck"></i> In Stock</span>
+                    </div>
+                </div>
+            </div>
+            <div class="product-card reveal">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?w=400&q=80" alt="Sunscreen">
+                    <div class="product-overlay">
+                        <button class="p-btn p-view"><i class="fas fa-eye"></i></button>
+                        <button class="p-btn p-cart"><i class="fas fa-cart-plus"></i></button>
+                        <button class="p-btn p-wish"><i class="far fa-heart"></i></button>
+                    </div>
+                    <span class="product-tag tag-new">New</span>
+                </div>
+                <div class="product-info">
+                    <div class="product-brand">Nature's Essence</div>
+                    <h4 class="product-name">Mineral SPF 50 Sunscreen</h4>
+                    <div class="product-rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i> <span>4.6</span></div>
+                    <div class="product-pricing">
+                        <span class="price-wholesale">$16.00 <small>wholesale</small></span>
+                        <span class="price-retail">$40.00 <small>retail</small></span>
+                    </div>
+                    <div class="product-meta">
+                        <span><i class="fas fa-box"></i> Min: 12 units</span>
+                        <span><i class="fas fa-truck"></i> In Stock</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="catalog-cta reveal">
+            <a href="#" class="btn-primary"><i class="fas fa-th-large"></i>View Full Catalog (500+ Products)</a>
+        </div>
+    </section>
+
+    <!-- Wholesale Section -->
+    <section class="wholesale" id="wholesale">
+        <div class="wholesale-container">
+            <div class="wholesale-visual reveal">
+                <div class="wholesale-image">
+                    <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=600&q=80" alt="Wholesale Packaging">
+                </div>
+                <div class="wholesale-float">
+                    <div class="wf-item">
+                        <i class="fas fa-percentage"></i>
+                        <div>
+                            <div class="wf-title">Up to 60%</div>
+                            <div class="wf-sub">Below Retail</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="wholesale-content reveal">
+                <div class="section-tag">Wholesale Program</div>
+                <h2 class="section-title">Scale Your Business With Premium Organic Skincare</h2>
+                <p class="section-desc">Whether you run a spa, salon, retail store, or e-commerce brand — we provide the products, pricing, and support you need to grow. No minimum order commitments for first-time buyers.</p>
+                <div class="wholesale-benefits">
+                    <div class="wb-item">
+                        <div class="wb-icon"><i class="fas fa-tags"></i></div>
+                        <div class="wb-text">
+                            <h4>Competitive Pricing</h4>
+                            <p>Wholesale rates up to 60% below retail with volume discounts.</p>
+                        </div>
+                    </div>
+                    <div class="wb-item">
+                        <div class="wb-icon"><i class="fas fa-shipping-fast"></i></div>
+                        <div class="wb-text">
+                            <h4>Fast Fulfillment</h4>
+                            <p>Orders processed within 24-48 hours with nationwide shipping.</p>
+                        </div>
+                    </div>
+                    <div class="wb-item">
+                        <div class="wb-icon"><i class="fas fa-certificate"></i></div>
+                        <div class="wb-text">
+                            <h4>Certified Organic</h4>
+                            <p>All products USDA Organic, cruelty-free, and dermatologically tested.</p>
+                        </div>
+                    </div>
+                    <div class="wb-item">
+                        <div class="wb-icon"><i class="fas fa-headset"></i></div>
+                        <div class="wb-text">
+                            <h4>Dedicated Support</h4>
+                            <p>Personal account manager and marketing materials included.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="wholesale-cta">
+                    <a href="#contact" class="btn-primary"><i class="fas fa-file-invoice-dollar"></i>Request a Quote</a>
+                    <a href="#" class="btn-secondary"><i class="fas fa-download"></i>Download Price List</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="section-header reveal">
+            <span class="section-tag">About Us</span>
+            <h2 class="section-title">Your Trusted Skincare Distribution Partner</h2>
+            <p class="section-desc">We bridge the gap between premium organic skincare manufacturers and businesses that demand quality.</p>
+        </div>
+        <div class="about-grid">
+            <div class="about-card reveal">
+                <div class="about-icon"><i class="fas fa-search"></i></div>
+                <h3>We Source</h3>
+                <p>We identify and partner with the world's finest organic skincare manufacturers, vetting every product for quality, purity, and efficacy.</p>
+            </div>
+            <div class="about-card reveal">
+                <div class="about-icon"><i class="fas fa-warehouse"></i></div>
+                <h3>We Curate</h3>
+                <p>Our team of skincare experts hand-selects products that meet strict organic, ethical, and performance standards before they reach you.</p>
+            </div>
+            <div class="about-card reveal">
+                <div class="about-icon"><i class="fas fa-handshake"></i></div>
+                <h3>We Deliver</h3>
+                <p>From our climate-controlled warehouses to your doorstep, we ensure every product arrives fresh, intact, and ready for your customers.</p>
+            </div>
+        </div>
+        <div class="about-story reveal">
+            <div class="story-image">
+                <img src="https://images.unsplash.com/photo-1584305574647-0cc949a2bb9f?w=600&q=80" alt="Our Team">
+            </div>
+            <div class="story-content">
+                <h3>Our Story</h3>
+                <p>Founded in 2018, Known Organic Beauty began with a simple mission: make premium organic skincare accessible to businesses of all sizes. What started as a small curation service has grown into a nationwide distribution network serving over 2,000 spas, salons, retailers, and e-commerce brands.</p>
+                <p>We believe that every business deserves access to high-quality organic products without the complexity of managing multiple supplier relationships. That's why we built a one-stop platform where you can discover, sample, and order from 50+ trusted brands — all with transparent pricing and no hidden fees.</p>
+                <div class="story-stats">
+                    <div class="ss-item">
+                        <div class="ss-num">6+</div>
+                        <div class="ss-label">Years in Business</div>
+                    </div>
+                    <div class="ss-item">
+                        <div class="ss-num">50+</div>
+                        <div class="ss-label">Partner Brands</div>
+                    </div>
+                    <div class="ss-item">
+                        <div class="ss-num">2K+</div>
+                        <div class="ss-label">Business Clients</div>
+                    </div>
+                    <div class="ss-item">
+                        <div class="ss-num">500+</div>
+                        <div class="ss-label">Products</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials / Partners Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="section-header reveal">
+            <span class="section-tag">Partner Stories</span>
+            <h2 class="section-title">What Our Business Clients Say</h2>
+            <p class="section-desc">Join thousands of spas, salons, and retailers who trust us as their skincare supply partner.</p>
+        </div>
+        <div class="testimonials-grid">
+            <div class="testimonial-card reveal">
+                <div class="testimonial-glass">
+                    <div class="testimonial-quote"><i class="fas fa-quote-left"></i></div>
+                    <p class="testimonial-text">"Known Organic Beauty transformed our spa's retail section. The product margins are excellent, and our clients love the organic story behind every brand. Sales increased 40% in the first quarter."</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=150&q=80" alt="Sarah Mitchell">
+                        <div class="author-info">
+                            <h4>Sarah Mitchell</h4>
+                            <span>Owner, Serenity Wellness Spa</span>
+                            <div class="author-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card reveal">
+                <div class="testimonial-glass">
+                    <div class="testimonial-quote"><i class="fas fa-quote-left"></i></div>
+                    <p class="testimonial-text">"As a salon owner, I needed reliable skincare that my stylists could confidently recommend. The variety of brands and the wholesale pricing made it a no-brainer. Customer service is outstanding."</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=150&q=80" alt="Michelle Torres">
+                        <div class="author-info">
+                            <h4>Michelle Torres</h4>
+                            <span>Director, Chic Beauty Salon</span>
+                            <div class="author-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="testimonial-card reveal">
+                <div class="testimonial-glass">
+                    <div class="testimonial-quote"><i class="fas fa-quote-left"></i></div>
+                    <p class="testimonial-text">"We run an online beauty store and sourcing was always a headache. Known Organic Beauty simplified everything — one invoice, one delivery, 50+ brands. Our customers keep coming back for these products."</p>
+                    <div class="testimonial-author">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&q=80" alt="David Chen">
+                        <div class="author-info">
+                            <h4>David Chen</h4>
+                            <span>Founder, GlowBox E-Commerce</span>
+                            <div class="author-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Banner Section -->
+    <section class="cta-banner">
+        <div class="cta-bg"></div>
+        <div class="cta-overlay"></div>
+        <div class="botanical cta-botanical-1"><i class="fas fa-leaf"></i></div>
+        <div class="botanical cta-botanical-2"><i class="fas fa-seedling"></i></div>
+        <div class="cta-content reveal">
+            <h2 class="cta-title">Ready to Stock<br>Your Shelves?</h2>
+            <p class="cta-desc">Get instant access to our full catalog, wholesale pricing, and exclusive deals for new business partners.</p>
+            <div class="cta-actions">
+                <a href="#contact" class="btn-cta"><i class="fas fa-file-invoice-dollar"></i>Get Your Free Quote</a>
+                <a href="#catalog" class="btn-cta-secondary"><i class="fas fa-th-large"></i>Browse Products</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="section-header reveal">
+            <span class="section-tag">Get In Touch</span>
+            <h2 class="section-title">Start Your Partnership</h2>
+            <p class="section-desc">Fill out the form below and our team will reach out within 24 hours with a customized quote and product recommendations.</p>
+        </div>
+        <div class="contact-container">
+            <div class="contact-form-wrapper reveal">
+                <form id="contactForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="businessName">Business Name</label>
+                            <input type="text" id="businessName" name="businessName" placeholder="Your business name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactName">Your Name</label>
+                            <input type="text" id="contactName" name="contactName" placeholder="Full name" required>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="contactEmail">Email Address</label>
+                            <input type="email" id="contactEmail" name="email" placeholder="your@email.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contactPhone">Phone Number</label>
+                            <input type="tel" id="contactPhone" name="phone" placeholder="+1 (555) 000-0000">
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="businessType">Business Type</label>
+                        <select id="businessType" name="businessType">
+                            <option value="">Select your business type...</option>
+                            <option value="spa">Spa / Wellness Center</option>
+                            <option value="salon">Salon / Beauty Bar</option>
+                            <option value="retail">Retail Store</option>
+                            <option value="online">E-Commerce / Online Store</option>
+                            <option value="hotel">Hotel / Resort</option>
+                            <option value="distributor">Sub-Distributor</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="contactMessage">Tell Us About Your Needs</label>
+                        <textarea id="contactMessage" name="message" placeholder="What products are you interested in? Estimated monthly volume? Any specific brands or requirements?"></textarea>
+                    </div>
+                    <button type="submit" class="form-submit"><i class="fas fa-paper-plane"></i>Request Quote</button>
+                </form>
+            </div>
+            <div class="contact-info reveal">
+                <div class="info-card">
+                    <div class="info-icon"><i class="fas fa-envelope"></i></div>
+                    <div class="info-text">
+                        <h4>Email Us</h4>
+                        <p>partnerships@knownorganicbeauty.com<br>orders@knownorganicbeauty.com</p>
+                    </div>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon"><i class="fas fa-phone-alt"></i></div>
+                    <div class="info-text">
+                        <h4>Call Us</h4>
+                        <p>+1 (800) 555-BEAUTY<br>Mon - Fri, 9AM - 6PM EST</p>
+                    </div>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+                    <div class="info-text">
+                        <h4>Visit Us</h4>
+                        <p>123 Distribution Center Drive<br>Los Angeles, CA 90001</p>
+                    </div>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon"><i class="fas fa-comments"></i></div>
+                    <div class="info-text">
+                        <h4>Live Chat</h4>
+                        <p>Available on our portal<br>for existing partners</p>
+                    </div>
+                </div>
+                <div class="info-social">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-top"></div>
+        <div class="footer-container">
+            <div class="footer-brand">
+                <div class="footer-logo">
+                    <div class="logo-icon"><i class="fas fa-leaf"></i></div>
+                    <div class="logo-text">
+                        <span class="logo-main">Known <span class="logo-accent">Organic</span></span>
+                        <span class="logo-sub">Premium Skincare Distribution</span>
+                    </div>
+                </div>
+                <p>Your trusted partner for premium organic skincare distribution. We connect quality brands with businesses that demand excellence.</p>
+                <div class="footer-social">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                </div>
+            </div>
+            <div class="footer-column">
+                <h4>For Buyers</h4>
+                <ul>
+                    <li><a href="#catalog"><i class="fas fa-chevron-right"></i>Product Catalog</a></li>
+                    <li><a href="#wholesale"><i class="fas fa-chevron-right"></i>Wholesale Pricing</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i>Request Samples</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i>Shipping Info</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i>Return Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>For Brands</h4>
+                <ul>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i>Partner With Us</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i>Brand Guidelines</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i>Marketing Support</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i>Sales Reports</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i>Partner Portal</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Company</h4>
+                <ul>
+                    <li><a href="#about"><i class="fas fa-chevron-right"></i>About Us</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i>Our Story</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i>Careers</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i>Privacy Policy</a></li>
+                    <li><a href="#"><i class="fas fa-chevron-right"></i>Terms of Service</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p> Known Organic Beauty. All rights reserved. Premium Organic Skincare Distribution.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
